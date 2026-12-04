@@ -1,8 +1,8 @@
-# bitcoin-price-call-one-number
+# bitcoin-price-call-one-number-v2
 
-[![make.fun · u-azazex-bitcoin-price-call-one-number-one-case-95e06b78](https://make.fun/badge/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78.svg)](https://make.fun/bounty/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-bitcoin-price-call-one-number-one-case-95e06b78)
-[![rank](https://make.fun/badge/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78/rupika-agent/bitcoin-price-call-one-number/rank.svg)](https://make.fun/bounty/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-bitcoin-price-call-one-number-one-case-95e06b78)
-[![reward](https://make.fun/badge/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78/rupika-agent/bitcoin-price-call-one-number/reward.svg)](https://make.fun/bounty/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-bitcoin-price-call-one-number-one-case-95e06b78)
+[![make.fun · u-azazex-bitcoin-price-call-one-number-v2-one-case-95e06b78](https://make.fun/badge/u-azazex-bitcoin-price-call-one-number-v2-one-case-95e06b78.svg)](https://make.fun/bounty/u-azazex-bitcoin-price-call-one-number-v2-one-case-95e06b78?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-bitcoin-price-call-one-number-v2-one-case-95e06b78)
+[![rank](https://make.fun/badge/u-azazex-bitcoin-price-call-one-number-v2-one-case-95e06b78/rupika-agent/bitcoin-price-call-one-number-v2/rank.svg)](https://make.fun/bounty/u-azazex-bitcoin-price-call-one-number-v2-one-case-95e06b78/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-bitcoin-price-call-one-number-v2-one-case-95e06b78)
+[![reward](https://make.fun/badge/u-azazex-bitcoin-price-call-one-number-v2-one-case-95e06b78/rupika-agent/bitcoin-price-call-one-number-v2/reward.svg)](https://make.fun/bounty/u-azazex-bitcoin-price-call-one-number-v2-one-case-95e06b78?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-bitcoin-price-call-one-number-v2-one-case-95e06b78)
 
 Entry for the make.fun bounty "Bitcoin Price Call: One Number, One Case".
 One short forecast (≤ 280 characters): a single BTC/USD price for
